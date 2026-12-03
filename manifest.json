@@ -1,0 +1,21 @@
+{
+  "name": "رفيق الحافظ V4",
+  "short_name": "رفيق الحافظ",
+  "description": "إدارة مراكز وحلقات تحفيظ القرآن الكريم",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6f2",
+  "theme_color": "#0B3D2E",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
